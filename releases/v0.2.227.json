@@ -1,0 +1,31 @@
+{
+  "version": "0.2.227",
+  "channel": "stable",
+  "files": [
+    {
+      "name": "Stru-AI-Desktop-Client-Setup-0.2.227.exe",
+      "bytes": 91376832,
+      "sha256": "828de908d6195fa1a0b0dcbb8fc24a3b8e7c20a44e6904564b7abc8022f89ce3"
+    },
+    {
+      "name": "Stru-AI-Desktop-Client-Setup-0.2.227.exe.blockmap",
+      "bytes": 98329,
+      "sha256": "7ecdd67c036aeeae43b54d443f46a09f6e5abd6d6a68f030b8f994f2a508a11c"
+    },
+    {
+      "name": "delta-win.json",
+      "bytes": 71,
+      "sha256": "2437690103fb5844bedfeae4461b34bde971d218729cccc4a0c006f7eec69a4d"
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 420,
+      "sha256": "05b6d0591c994c6a90acd1bf14f513097f123e3d79a184bafbda6e6ba01d8d2d"
+    },
+    {
+      "name": "native-delta-win.json",
+      "bytes": 47,
+      "sha256": "fd955f28ea4b3168ac33281e1744e2c365b54f5270b2b9c9969a4b9060bc6697"
+    }
+  ]
+}
